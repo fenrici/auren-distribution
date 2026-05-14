@@ -99,7 +99,7 @@ export function ContactSection() {
                   Offices
                 </p>
                 <p className="mt-2 leading-relaxed">
-                  Argentina · China — coordinated program delivery worldwide.
+                  United States · Argentina · China — coordinated program delivery worldwide.
                 </p>
               </div>
             </Reveal>

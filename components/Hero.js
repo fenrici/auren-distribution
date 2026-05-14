@@ -67,7 +67,7 @@ export function Hero() {
         >
           {[
             { k: "Concept to shelf", v: "End-to-end development" },
-            { k: "Dual-hemisphere", v: "Argentina & China offices" },
+            { k: "Tri-region presence", v: "Argentina · United States · China" },
             { k: "Export mindset", v: "Built for global markets" },
           ].map((item) => (
             <div key={item.k} className="text-left">

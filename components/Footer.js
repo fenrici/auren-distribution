@@ -38,7 +38,9 @@ export function Footer() {
 
           <div className="text-sm">
             <p className="font-semibold text-white">Offices</p>
-            <p className="mt-2 text-slate-400">Argentina &amp; China</p>
+            <p className="mt-2 text-slate-400">
+              Argentina · United States · China
+            </p>
             <p className="mt-6 font-semibold text-white">Email</p>
             <Link
               href="mailto:admin@aurenusa.com"

@@ -5,6 +5,14 @@ import { siteImages } from "../lib/site-images";
 
 const offices = [
   {
+    name: "United States Office",
+    city: "Miami",
+    focus:
+      "North American market development, regulatory alignment and strategic partnerships across the United States.",
+    image: siteImages.unitedStatesFlag,
+    alt: "Flag of the United States representing the U.S. office",
+  },
+  {
     name: "Argentina Office",
     city: "Buenos Aires",
     focus:
@@ -47,16 +55,16 @@ export function OfficesSection() {
             </Reveal>
             <Reveal delay={0.12}>
               <p className="mt-5 text-lg leading-relaxed text-slate-300">
-                Auren Distribution operates internationally with offices in
-                Argentina and China, connecting product development, sourcing and
-                global distribution.
+                Auren Distribution operates internationally with offices in the
+                United States, Argentina and China, connecting product development,
+                sourcing and global distribution.
               </p>
             </Reveal>
           </div>
 
-          <div className="mt-16 grid gap-8 lg:grid-cols-2 lg:gap-10">
+          <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {offices.map((o, i) => (
-              <Reveal key={o.name} delay={0.08 * i}>
+              <Reveal key={o.name} delay={0.06 * i}>
                 <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/15 bg-white/10 shadow-2xl shadow-black/30 backdrop-blur-xl transition duration-500 hover:border-white/25 hover:bg-white/14 hover:shadow-black/40">
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-gradient-to-br from-slate-950 via-navy to-slate-900">
                     <SafeImage
@@ -64,7 +72,7 @@ export function OfficesSection() {
                       fallbacks={o.image.fallbacks}
                       alt={o.alt}
                       fill
-                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       className="object-contain object-center p-8 transition duration-500 ease-out sm:p-10 lg:p-12"
                     />
                     <div className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-navy/85 via-navy/20 to-transparent" />
